@@ -242,4 +242,5 @@ Feel free to extend this simulation with:
 
 #   I N T E L L I G E N T - M U L T I - A G E N T - B A S E D - M I C R O G R I D - E N E R G Y - M A N A G E M E N T - S Y S T E M  
  #   I N T E L L I G E N T - M U L T I - A G E N T - B A S E D - M I C R O G R I D - E N E R G Y - M A N A G E M E N T - S Y S T E M  
+ #   M E S A - P o w e r e d - S m a r t - M i c r o g r i d - S i m u l a t i o n - w i t h - N e t L o g o - S t y l e - V i s u a l i z a t i o n  
  
